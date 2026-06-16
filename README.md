@@ -1,0 +1,2 @@
+# 3rd assignment
+This repository contains Python Object-Oriented Programming (OOP) assignments and a mini project. The projects include a Bank Account System, Library Management System, Calculator with Exception Handling, and a Billing System. These programs were developed to practice core Python concepts such as classes, objects, constructors, methods, exception handling, and real-world problem-solving using OOP principles.
